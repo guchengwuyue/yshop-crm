@@ -1,16 +1,27 @@
 # YSHOP 意象 AI-CRM
 
-> Spring Boot 3 + LangChain4j+ Vue3 前后端分离，打通企业微信SCRM一体，帮销售全流程管好客户，AI驱动精细化客户管理，从线索到成交全链路覆盖，直接拉动销售业绩。
+> Spring Boot 3 + LangChain4j + Vue3 前后端分离，打通企业微信 SCRM 一体，AI 智能助手 + MCP 可接入，帮销售全流程管好客户，从线索到成交、续费与库存全链路覆盖，直接拉动销售业绩。
 
-**官网：** [https://www.yixiang.co/](https://www.yixiang.co/)
+**官网：** [https://www.yixiang.co/](https://www.yixiang.co/)  
 
 ---
 
 ## 产品简介
 
-YSHOP意象AI-CRM，面向销售团队的 AI CRM：打通企业微信 SCRM 一体，覆盖线索、客户、商机到合同成交全流程。内置 AI 智能助手，用自然语言即可查询与创建日程、线索、客户、商机、合同，查看业绩并生成日/周/月报；同时支持库存管理与 AI OCR 识别客户，减少手工录入。
+面向销售团队的 AI CRM：打通企业微信，与 SCRM 一体，覆盖线索、客户、商机到合同成交全流程。内置 AI 智能助手与 MCP 接入，可用自然语言办事，也可让 WorkBuddy / Cursor / Claude 等 Agent 直连本系统；进销存支持多仓调拨，合同支持续费提醒与支出核算，销售过程更可追踪。
 
-**技术栈：** Spring Boot 3 · LangChain4j  · Spring Security OAuth2 · MyBatis Plus · JWT · Redis · Vue3 · uni-app
+**技术栈：** Spring Boot 3 · LangChain4j · MCP · Spring Security OAuth2 · MyBatis Plus · Redis · Vue3 · Element Plus · uni-app
+
+---
+
+## 项目价值
+
+| | 能力 | 说明 |
+|--|------|------|
+| 1 | 前后端分离 | Spring Boot 3 + LangChain4j + Vue3，架构清晰、易扩展 |
+| 2 | 企微 · SCRM | 打通企业微信，SCRM 一体，协作更顺畅 |
+| 3 | 全流程管客户 | 从线索到成交、续费与支出全链路覆盖，过程可控 |
+| 4 | AI 助手 + MCP | 自然语言办事，Agent 可经 MCP 按权限接入本系统 |
 
 ---
 
@@ -18,36 +29,47 @@ YSHOP意象AI-CRM，面向销售团队的 AI CRM：打通企业微信 SCRM 一�
 
 | 入口 | 说明 |
 |------|------|
-| 演示地址 | https://www.yixiang.co/p/yixiangcrmxitong.html|
+| 产品介绍 | https://www.yixiang.co/p/yixiangcrmxitong.html |
+
 
 ---
 
-## AI-CRM 功能列表
+## 功能特性
+
+产品功能介绍。在客户、线索、商机、合同、项目、工作报告与 AI 助手基础上，新增 MCP 接入、合同续费/支出、多仓库存（调拨/正次转换）、绩效管理、企微部门绑定，以及财务、渠道活码、云呼叫、OCR 与在线收款等能力。
 
 | 模块 | 功能 |
 |------|------|
+| AI 智能助手 | 查建日程/线索/客户/商机/合同，统计客户与本月业绩，查看员工销售简报，写日/周/月报 |
+| MCP 接入 | 一键复制配置到 WorkBuddy / Cursor / Claude 等 Agent，按登录账号权限访问 CRM；支持站内 AI 绑定外部 MCP 服务 |
 | 控制台 | 工作台、待办事项 |
 | 日常办公 | 我的日程、审批管理、工作汇报、通知管理 |
-| AI 助手 | CRM 小助手、模型配置 |
-| 线索管理 | 线索管理、线索池、跟进记录 |
-| 客户管理 | 客户管理、客户标签、系统配置（自定义表单） |
-| 商机管理 | 商机需求、跟进记录 |
-| 合同管理 | 合同订单、合同签约、合同回款、回款计划 |
+| 线索管理 | 线索录入、分配、转移与转化，线索池、跟进记录 |
+| 客户管理 | 客户全生命周期，团队协作、公海流转、标签、自定义表单 |
+| 商机管理 | 商机需求、跟进与转化管理 |
+| 合同管理 | 合同全流程；关注、异常标记、移交；续费到期提醒、续费类型与凭证；合同支出审批入账 |
+| 发票管理 | 发票业务管理，支持关联回款 |
 | 项目管理 | 项目分类、项目管理、任务管理 |
+| 绩效管理 | 业绩目标、业绩分成与业绩统计独立模块 |
 | 财务管理 | 发票管理、收支记账、账目科目、收支统计 |
-| 库存管理 | 商品管理、商品入库、商品出库、商品盘库、库存查询、入库时序、出库时序、供应商管理、支付配置 |
-| 企微管理 | 微信员工、微信客户、客群列表、客户消息、客户群聊、朋友圈、渠道活码、自动建群、群发素材、微信配置 |
+| 多仓库存  | 多仓库主档、入库/出库/盘点、调拨、正次转换，仓 SKU 余额与流水可追溯 |
+| 企微 / SCRM | 微信员工/客户、客群、群发、朋友圈、渠道活码、自动建群、素材、部门绑定 |
 | 企业钉钉 | 钉钉配置、钉钉员工、钉钉客户 |
-| 云呼中心 | 通话看板、云呼坐席、呼叫记录、云呼配置 |
+| 云呼中心 | Local 手机、SIP 浏览器 WebRTC、Gateway IP 话机三种模式 |
+| AI OCR | 上传名片/证件等图片，自动识别客户信息并一键入库 |
+| 合同收款 | 微信与支付宝在线收款（商业版） |
+| 移动端 | uni-app 支持小程序与 H5 |
 | 企业管理 | 员工管理、角色管理、部门管理、岗位管理 |
 
 ---
 
 
-## 视频资料
-如果对您有帮助，您可以点右上角 "Star" 支持一下，这样我们才有继续免费下去的动力，谢谢！ QQ交流群 (入群前，请在网页右上角点 "Star" )，群里有视频教程与开发文档哦！！
 
-交流QQ群：544263002
+## 视频资料
+
+如果对您有帮助，您可以点右上角 "Star" 支持一下，这样我们才有继续免费下去的动力，谢谢！QQ 交流群（入群前，请在网页右上角点 "Star"），群里有视频教程与开发文档哦！！
+
+交流 QQ 群：544263002
 
 ---
 
@@ -111,10 +133,11 @@ YSHOP意象AI-CRM，面向销售团队的 AI CRM：打通企业微信 SCRM 一�
    npm run dev
    ```
 
+---
 
 ## 后台截图
 
-### CRM系统效果图
+### CRM 系统效果图
 
 | |
 |:---:|
@@ -124,12 +147,11 @@ YSHOP意象AI-CRM，面向销售团队的 AI CRM：打通企业微信 SCRM 一�
 | ![客户管理](assets/screenshot-customer.png) |
 | ![合同审批](assets/screenshot-contract-approval.png) |
 
-
 ---
 
 ## 技术栈
 
-**后端：** Spring Boot 3 · LangChain4j  ·  Spring Security OAuth2 · MyBatis / MyBatis Plus · Redis · Lombok · Hutool
+**后端：** Spring Boot 3 · LangChain4j · MCP · Spring Security OAuth2 · MyBatis / MyBatis Plus · Redis · Lombok · Hutool
 
 **前端：** Vue 3 · Element Plus · uni-app（Vue3）
 
