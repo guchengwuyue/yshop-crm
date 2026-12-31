@@ -1,6 +1,6 @@
 # YSHOP 意象 AI-CRM
 
-> Spring Boot 3 + LangChain4j+ Vue3 前后端分离，打通企业微信，多租户+SCRM一体，帮销售全流程管好客户，AI驱动精细化客户管理，从线索到成交全链路覆盖，直接拉动销售业绩。
+> Spring Boot 3 + LangChain4j+ Vue3 前后端分离，打通企业微信SCRM一体，帮销售全流程管好客户，AI驱动精细化客户管理，从线索到成交全链路覆盖，直接拉动销售业绩。
 
 **官网：** [https://www.yixiang.co/](https://www.yixiang.co/)
 
@@ -8,7 +8,7 @@
 
 ## 产品简介
 
-YSHOP意象AI-CRM，面向销售团队的 AI CRM：打通企业微信，多租户与 SCRM 一体，覆盖线索、客户、商机到合同成交全流程。内置 AI 智能助手，用自然语言即可查询与创建日程、线索、客户、商机、合同，查看业绩并生成日/周/月报；同时支持库存管理与 AI OCR 识别客户，减少手工录入。
+YSHOP意象AI-CRM，面向销售团队的 AI CRM：打通企业微信 SCRM 一体，覆盖线索、客户、商机到合同成交全流程。内置 AI 智能助手，用自然语言即可查询与创建日程、线索、客户、商机、合同，查看业绩并生成日/周/月报；同时支持库存管理与 AI OCR 识别客户，减少手工录入。
 
 **技术栈：** Spring Boot 3 · LangChain4j  · Spring Security OAuth2 · MyBatis Plus · JWT · Redis · Vue3 · uni-app
 
